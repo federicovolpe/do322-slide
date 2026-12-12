@@ -1,5 +1,5 @@
-# DO322 — mappe e schemi animati
+# DO322 — mappa e schemi animati
 
-Repository per le mappe interattive e gli schemi animati (HTML) del corso **DO322**.
+Corso **DO322** (Red Hat OpenShift Installation Lab, OpenShift 4.6): una mappa interattiva (6 capitoli, 12 scene) e 12 schemi animati, solo HTML.
 
-Al momento vuota: il materiale verrà aggiunto qui. Solo file HTML, nessun manuale o materiale ufficiale Red Hat.
+Pubblicati su GitHub Pages: https://federicovolpe.github.io/do322-slide/
